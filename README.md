@@ -1,6 +1,10 @@
-# xarray-stac-dask-pyGMT
+# cloudnative
 
 This is a repository where I post some of my learnings for xarray, pystac, dask and PyGMT.
+
+You can also find a recent talk given for [IEEE GRSS MIT Bangalore](https://github.com/EllenB/grss_oct_talk_eb).
+
+This repository is in progress and currently you will find most material for the talk 
 
 IN PROGRESS
 
@@ -17,6 +21,8 @@ IN PROGRESS
 05 - Processing larger data with Dask - NDVI/RGB composite or other for larger area (Karnataka, Tamil Nadu) or (large) climate example. 
 
 06 - [Digital Elevation Models with xarray, pystac and PyGMT](notebooks/06_raster_pystac.ipynb): A digital elevation model for The Nilgiris area. 
+
+Newer codes from the 30DayMapChallenge 2026 to add.
 
 07 - Zarr - ESA data
 
