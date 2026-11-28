@@ -14,6 +14,8 @@ IN PROGRESS
 
 02 - [Create a cloud free median composte on a small area](notebooks/02_cloud_free_composite_S2_small_area_2.ipynb)
 
+xx - [Computing Landsat Land Surface Temperature using pystac](notebooks/day_09_urban_rural_c.ipynb)
+
 03 - Dask fundamentals
 
 04 - [Installing Dask in AWS using Coiled](notebooks/05_scaling_setup.md) - Under review
@@ -22,15 +24,17 @@ IN PROGRESS
 
 06 - [Digital Elevation Models with xarray, pystac and PyGMT](notebooks/06_raster_pystac.ipynb): A digital elevation model for The Nilgiris area. 
 
+TO DO: Use the newer codes from the 30DayMapChallenge
+
 Newer codes from the 30DayMapChallenge 2026 to add.
 
-07 - Zarr - ESA data
+07 - Zarr - ESA data + ECMWF data (move scripts from GRSS talk here)
 
 0x - Other 
 
--  Extracting information regarding the processing baseline in a collection
+-  Extracting information regarding the processing baseline in a collection - Sentinel 2 before and after
 
-- stackstac versus odc-stac (in progress)
+- stackstac versus odc-stac (in progress) - change scripts to odc-stac instead of stackstac
 
 
 
