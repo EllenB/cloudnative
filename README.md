@@ -16,7 +16,7 @@ IN PROGRESS
 
 02 - [Create a cloud free median composte on a small area](notebooks/02_cloud_free_composite_S2_small_area_2.ipynb)
 
-xx - [Illustration of lazy evaluationd](day_28_feeling.ipynb)
+xx - [Illustration of lazy evaluationd](notebooks/day_28_feeling.ipynb)
 
 xx - [Computing Landsat Land Surface Temperature using pystac](notebooks/day_09_urban_rural_c.ipynb)
 
