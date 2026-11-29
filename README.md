@@ -4,7 +4,9 @@ This is a repository where I post some of my learnings for xarray, pystac, dask 
 
 You can also find a recent talk given for [IEEE GRSS MIT Bangalore](https://github.com/EllenB/grss_oct_talk_eb).
 
-This repository is in progress and currently you will find most material for the talk 
+This repository is in progress. 
+
+Some links below is from code written for the [30DayMapChallenge](https://github.com/EllenB/30-day-map-challenge-2026) and other scripts are from the [EOPF challenge](https://github.com/EllenB/community-notebook-competition/blob/main/submissions/land_surface_temperature_and_normalised_difference_vegetation_index_in_brussels/submission.ipynb). 
 
 IN PROGRESS
 
@@ -13,6 +15,8 @@ IN PROGRESS
 01 - Xarray fundamentals
 
 02 - [Create a cloud free median composte on a small area](notebooks/02_cloud_free_composite_S2_small_area_2.ipynb)
+
+xx - [Illustration of lazy evaluationd](day_28_feeling.ipynb)
 
 xx - [Computing Landsat Land Surface Temperature using pystac](notebooks/day_09_urban_rural_c.ipynb)
 
